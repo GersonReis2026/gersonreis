@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerson Reis • Oficial | Música • Arquitetura • Design • Literatura</title>
+  <meta name="description" content="Portfólio e folder oficial de Gerson Araújo dos Reis (Gerson Reis • Oficial). Música autoral, arquitetura, design automotivo e literatura.">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Playfair Display (artístico/clássico) e Inter (limpo/moderno) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Configuração personalizada de cores e fontes no Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0c0b0a',
+            charcoal: '#151311',
+            wood: '#231d17',
+            amberGold: '#d4a359',
+            amberLight: '#ecc88a',
+            cream: '#f3ede2',
+            mutedSand: '#a3998b',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Textura sutil de vinil/grão e linhas arquitetônicas no fundo */
+    body {
+      background-color: #0c0b0a;
+      color: #f3ede2;
+      background-image: 
+        radial-gradient(circle at 50% 0%, rgba(212, 163, 89, 0.08) 0%, transparent 55%),
+        radial-gradient(circle at 85% 30%, rgba(92, 62, 34, 0.12) 0%, transparent 45%),
+        linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 60px 60px, 60px 60px;
+    }
+
+    /* Efeito de brilho dourado suave nos cards */
+    .art-card {
+      background: linear-gradient(145deg, rgba(27, 23, 19, 0.85) 0%, rgba(16, 14, 12, 0.92) 100%);
+      border: 1px solid rgba(212, 163, 89, 0.16);
+      transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+    .art-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(212, 163, 89, 0.45);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), 0 0 25px rgba(212, 163, 89, 0.08);
+    }
+
+    /* Efeito sutil de sulcos de disco de vinil na moldura da foto */
+    .vinyl-ring {
+      background: repeating-radial-gradient(
+        circle at center,
+        #181512 0px,
+        #181512 3px,
+        #221d17 4px,
+        #14110f 6px
+      );
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.8), 0 0 2px 1px rgba(212, 163, 89, 0.35);
+    }
+
+    /* Animação de entrada suave */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUpAnim 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    }
+    @keyframes fadeUpAnim {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-amberGold selection:text-obsidian min-h-screen flex flex-col">
+
+  <!-- Barra de Status Discreta (Teste de Domínio) -->
+  <div class="w-full bg-charcoal/90 border-b border-amberGold/20 backdrop-blur-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2 text-amberLight/90">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amberGold opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-amberGold"></span>
+        </span>
+        <span class="tracking-wide uppercase font-medium">Página Oficial em Construção — Teste de Domínio: <strong class="text-cream font-semibold">www.gersonreis.com.br</strong></span>
+      </div>
+      <div class="hidden sm:flex items-center gap-4 text-mutedSand">
+        <a href="#obras" class="hover:text-amberGold transition-colors">Obras</a>
+        <a href="#redes" class="hover:text-amberGold transition-colors">Redes & Plataformas</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Conteúdo Principal -->
+  <main class="flex-grow w-full max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-20 sm:pt-20">
+
+    <!-- Cabeçalho / Hero Section (Folder de Apresentação) -->
+    <header class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pb-16 border-b border-amberGold/15">
+      
+      <!-- Texto Principal -->
+      <div class="lg:col-span-7 text-center lg:text-left fade-up">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-amberGold/30 bg-wood/40 text-amberLight text-xs tracking-widest uppercase mb-6">
+          <span>@gersonreis•oficial</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-cream leading-tight">
+          Gerson Reis <span class="text-amberGold font-normal italic">• Oficial</span>
+        </h1>
+
+        <p class="mt-4 text-sm sm:text-base tracking-[0.18em] uppercase text-amberLight/90 font-medium">
+          Música • Arquitetura • Design • Literatura
+        </p>
+
+        <p class="mt-7 text-mutedSand text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+          Um espaço autoral onde o som das cordas encontra o traço da arquitetura, o design visionário de máquinas e o peso da palavra escrita. Este folder marca o primeiro passo do nosso novo endereço digital oficial.
+        </p>
+
+        <!-- Botões de Ação Rápida -->
+        <div class="mt-9 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+          <a href="#redes" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-amberGold text-obsidian font-semibold text-sm tracking-wide hover:bg-amberLight transition-all shadow-lg shadow-amberGold/15 flex items-center justify-center gap-2">
+            <span>Ouvir & Acompanhar</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </a>
+          <a href="#obras" class="w-full sm:w-auto px-7 py-3.5 rounded-full border border-amberGold/40 text-cream hover:border-amberGold hover:bg-amberGold/10 font-medium text-sm tracking-wide transition-all flex items-center justify-center">
+            Explorar Obras
+          </a>
+        </div>
+      </div>
+
+      <!-- Espaço para Foto de Perfil / Capa (Estilo Vinil & Moldura Clássica) -->
+      <div class="lg:col-span-5 flex justify-center fade-up delay-100">
+        <div class="relative p-5 sm:p-6 rounded-full vinyl-ring">
+          <div class="relative w-56 h-56 sm:w-72 sm:h-72 rounded-full overflow-hidden border-2 border-amberGold/50 bg-charcoal shadow-inner flex items-center justify-center">
+            
+            <!-- =================================================================
+                 COMO COLOCAR SUA FOTO AQUI:
+                 1. Suba uma foto sua na mesma pasta do index.html no GitHub 
+                    (por exemplo, com o nome: foto-gerson.jpg).
+                 2. No atributo src="" abaixo, substitua o link do placeholder
+                    por "foto-gerson.jpg" (sem aspas extras).
+                 ================================================================= -->
+            <img 
+              src="https://placehold.co/600x600/181410/d4a359?text=Gerson+Reis%0A%E2%80%A2+Oficial+%E2%80%A2" 
+              alt="Gerson Reis - Foto de Perfil Oficial"
+              onerror="this.onerror=null; this.src='https://placehold.co/600x600/181410/d4a359?text=GR';"
+              class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+            >
+            
+            <!-- Sobreposição artística sutil -->
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/50 via-transparent to-amberGold/10 pointer-events-none"></div>
+          </div>
+
+          <!-- Detalhe decorativo dourado -->
+          <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-obsidian border border-amberGold/40 text-[11px] tracking-widest uppercase text-amberLight whitespace-nowrap shadow-md">
+            Gerson A. dos Reis
+          </div>
+        </div>
+      </div>
+
+    </header>
+
+    <!-- Seção de Obras & Frentes de Trabalho -->
+    <section id="obras" class="pt-16 sm:pt-20">
+      <div class="text-center max-w-2xl mx-auto mb-12 fade-up delay-100">
+        <span class="text-xs uppercase tracking-[0.25em] text-amberGold font-medium">Portfólio & Referências</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-cream mt-2">Quatro Frentes Criativas</h2>
+        <div class="w-16 h-px bg-amberGold/50 mx-auto mt-5"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+
+        <!-- 1. Música Autoral -->
+        <article class="art-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between fade-up delay-100">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-amberGold/10 border border-amberGold/30 flex items-center justify-center text-amberGold">
+                <!-- Ícone Vinil/Música -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"/>
+                </svg>
+              </div>
+              <span class="text-xs tracking-widest uppercase text-amberLight/70 border border-amberGold/20 px-3 py-1 rounded-full">+200 Composições</span>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-cream">Música Autoral</h3>
+            <p class="mt-3 text-mutedSand text-sm sm:text-base leading-relaxed">
+              Um catálogo vasto que transita entre o folk-rock, o classic rock e a intimidade do acústico. Canções com alma, história e arranjos marcantes.
+            </p>
+          </div>
+          <div class="mt-6 pt-5 border-t border-amberGold/15">
+            <p class="text-[11px] uppercase tracking-widest text-amberGold mb-2.5">Lançamentos em Destaque</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">Minha Casa, Meu Lar</span>
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">O Preço do Meu Paraíso</span>
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">Rastros de Amor</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Arquitetura & Projetos -->
+        <article class="art-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between fade-up delay-200">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-amberGold/10 border border-amberGold/30 flex items-center justify-center text-amberGold">
+                <!-- Ícone Arquitetura/Compasso -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M4 18h16M6 18V9l6-5 6 5v9M9 21v-6a3 3 0 016 0v6"/>
+                </svg>
+              </div>
+              <span class="text-xs tracking-widest uppercase text-amberLight/70 border border-amberGold/20 px-3 py-1 rounded-full">Espaço & Traço</span>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-cream">Arquitetura & Projetos</h3>
+            <p class="mt-3 text-mutedSand text-sm sm:text-base leading-relaxed">
+              Concepções arquitetônicas que valorizam a paisagem, a madeira, a pedra e a experiência sensorial de contemplar o horizonte.
+            </p>
+          </div>
+          <div class="mt-6 pt-5 border-t border-amberGold/15">
+            <p class="text-[11px] uppercase tracking-widest text-amberGold mb-2.5">Projetos de Referência</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">Mirante dos Reis (Piracaia)</span>
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">Mirante de São Paulo</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Design Automotivo & Conceitos -->
+        <article class="art-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between fade-up delay-200">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-amberGold/10 border border-amberGold/30 flex items-center justify-center text-amberGold">
+                <!-- Ícone Design Automotivo -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 17H4a2 2 0 01-2-2v-3l2.2-4.4A2 2 0 016 6.5h12a2 2 0 011.8 1.1L22 12v3a2 2 0 01-2 2h-1m-14 0a2 2 0 104 0m-4 0h4m6 0a2 2 0 104 0m-4 0h4"/>
+                </svg>
+              </div>
+              <span class="text-xs tracking-widest uppercase text-amberLight/70 border border-amberGold/20 px-3 py-1 rounded-full">Conceitos</span>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-cream">Design Automotivo</h3>
+            <p class="mt-3 text-mutedSand text-sm sm:text-base leading-relaxed">
+              Linhas arrojadas, identidade própria e engenharia criativa voltada para veículos-conceito que unem força, robustez e elegância clássica.
+            </p>
+          </div>
+          <div class="mt-6 pt-5 border-t border-amberGold/15">
+            <p class="text-[11px] uppercase tracking-widest text-amberGold mb-2.5">Séries & Modelos</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">THE KINGS — Terrera GR-01</span>
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">The King's Ways</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Literatura -->
+        <article class="art-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between fade-up delay-300">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-amberGold/10 border border-amberGold/30 flex items-center justify-center text-amberGold">
+                <!-- Ícone Livro/Literatura -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                </svg>
+              </div>
+              <span class="text-xs tracking-widest uppercase text-amberLight/70 border border-amberGold/20 px-3 py-1 rounded-full">Obras Autorais</span>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-cream">Literatura</h3>
+            <p class="mt-3 text-mutedSand text-sm sm:text-base leading-relaxed">
+              Narrativas que misturam mistério, memória, filosofia urbana e ficção, construindo universos literários ricos e envolventes.
+            </p>
+          </div>
+          <div class="mt-6 pt-5 border-t border-amberGold/15">
+            <p class="text-[11px] uppercase tracking-widest text-amberGold mb-2.5">Títulos em Destaque</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">A Corrida do Ouro da Cidade Grande</span>
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">O Beija-flor de Nazca</span>
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">Dualis</span>
+              <span class="px-3 py-1 rounded-lg bg-obsidian/70 border border-amberGold/15 text-xs text-cream/90">Casarão Rizzo</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Seção de Atalhos para Redes Sociais e Plataformas -->
+    <section id="redes" class="pt-16 sm:pt-20">
+      <div class="art-card rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden">
+        <!-- Detalhe de fundo -->
+        <div class="absolute -top-24 -right-24 w-64 h-64 bg-amberGold/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-wood/60 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10">
+          <span class="text-xs uppercase tracking-[0.25em] text-amberGold font-medium">Conecte-se</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-cream mt-2">Redes & Plataformas Oficiais</h2>
+          <p class="mt-3 text-mutedSand max-w-xl mx-auto text-sm sm:text-base">
+            Escolha sua plataforma favorita para ouvir os lançamentos, acompanhar bastidores e ficar por dentro das novidades de <strong class="text-cream font-medium">@gersonreis•oficial</strong>.
+          </p>
+
+          <!-- Grid de Botões das Redes -->
+          <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
+
+            <!-- YouTube (Substitua o href="#" pelo link do seu canal) -->
+            <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" 
+               class="group flex items-center justify-center gap-3 px-6 py-4 rounded-2xl bg-obsidian/80 border border-amberGold/25 hover:border-amberGold hover:bg-wood/60 transition-all duration-300">
+              <svg class="w-6 h-6 text-amberGold group-hover:scale-110 transition-transform" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              <span class="font-medium text-cream tracking-wide">YouTube</span>
+            </a>
+
+            <!-- Instagram (Substitua o href="#" pelo link do seu perfil) -->
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" 
+               class="group flex items-center justify-center gap-3 px-6 py-4 rounded-2xl bg-obsidian/80 border border-amberGold/25 hover:border-amberGold hover:bg-wood/60 transition-all duration-300">
+              <svg class="w-6 h-6 text-amberGold group-hover:scale-110 transition-transform" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+              <span class="font-medium text-cream tracking-wide">Instagram</span>
+            </a>
+
+            <!-- TikTok (Substitua o href="#" pelo link do seu perfil) -->
+            <a href="https://tiktok.com/" target="_blank" rel="noopener noreferrer" 
+               class="group flex items-center justify-center gap-3 px-6 py-4 rounded-2xl bg-obsidian/80 border border-amberGold/25 hover:border-amberGold hover:bg-wood/60 transition-all duration-300">
+              <svg class="w-5 h-5 text-amberGold group-hover:scale-110 transition-transform" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+              </svg>
+              <span class="font-medium text-cream tracking-wide">TikTok</span>
+            </a>
+
+            <!-- Spotify (Substitua o href="#" pelo link do seu artista) -->
+            <a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer" 
+               class="group flex items-center justify-center gap-3 px-6 py-4 rounded-2xl bg-obsidian/80 border border-amberGold/25 hover:border-amberGold hover:bg-wood/60 transition-all duration-300">
+              <svg class="w-6 h-6 text-amberGold group-hover:scale-110 transition-transform" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+              </svg>
+              <span class="font-medium text-cream tracking-wide">Spotify</span>
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="border-t border-amberGold/15 bg-charcoal/60">
+    <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <p class="text-sm text-mutedSand">
+        © 2026 <strong class="text-cream font-medium">Gerson Reis • Oficial</strong> | Gerson Araújo dos Reis
+      </p>
+      <p class="text-xs text-mutedSand/75 tracking-wide">
+        Domínio oficial: <span class="text-amberLight">www.gersonreis.com.br</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script simples para atualizar o ano automaticamente se necessário e dar suavidade -->
+  <script>
+    // Mensagem discreta no console para confirmar que o carregamento foi bem-sucedido
+    console.log("Gerson Reis • Oficial — Página de teste de domínio carregada com sucesso.");
+  </script>
+</body>
+</html>
